@@ -3,11 +3,12 @@ name: workflow-lint
 # Static validation of GitHub Actions workflows (actionlint + shellcheck).
 # Added by the 2026-09-30 security audit so workflow changes always produce
 # an exact-head check (the other workflows are path-filtered to drafts/videos).
+# Runs on every pull request (no paths filter, 2026-12-12): a docs-only PR
+# otherwise reports no check at all, and the exact-head review helper refuses
+# a head without checks, so such a PR could never be approved.
 
 on:
   pull_request:
-    paths:
-      - ".github/workflows/**"
   merge_group:
   push:
     branches: [main]
