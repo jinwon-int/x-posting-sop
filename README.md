@@ -155,8 +155,14 @@ scripts/publish-thread.sh drafts/<file>.md
 
 ### Phase A: Research
 
+> `jinwon-int/agent-olympics` is moving to **private** (2026-12-12). Read it
+> with your authenticated `gh` as background only: do not link the repository,
+> its issues or files in a post, and do not quote code, Q-set items or run
+> records from it — the `safety.md` check "비공개 레포 내용·미공개 계획·미발표
+> 정보가 없는가" applies to everything taken from it.
+
 ```bash
-# 1. Review repository content
+# 1. Review repository content (background only — see the note above)
 gh repo view jinwon-int/agent-olympics
 
 # 2. Check existing post history (avoid duplication)
